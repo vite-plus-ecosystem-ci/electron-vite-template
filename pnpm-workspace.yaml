@@ -41,8 +41,8 @@ minimumReleaseAgeExclude:
   - "@voidzero-dev/vite-plus-win32-x64-msvc@1.1.0"
   - vite-plus@1.1.0
 catalog:
-  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
-  vite-plus: 0.0.0-commit.481cf068ae3579b29e9e3cd79d3f7dbe87f0b1ac
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
+  vite-plus: 0.0.0-commit.bc2f24b7e815286f859ed1558889fd521ae7eff8
 overrides:
   vite@*: "catalog:"
 peerDependencyRules:
